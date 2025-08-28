@@ -1,15 +1,43 @@
 {
-  "name": "component-create",
-  "description": "create(1) command for component(1)",
+  "name": "ea-factory",
   "version": "1.0.0",
-  "license": "MIT",
+  "description": "A StrategyQuant-inspired application for building and backtesting MT5 Expert Advisors.",
+  "main": ".webpack/main",
+  "private": true,
+  "author": "Jules, Algorithmic Developer",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
   "dependencies": {
-    "component-consoler": "^1.0.0",
-    "commander": "0.6.*",
-    "mkdirp": "~0.3.5"
+    "electron-squirrel-startup": "^1.0.1",
+    "knex": "^3.1.0",
+    "sqlite3": "^5.1.7"
   },
   "devDependencies": {
-    "minstache": "^1.1.0"
-  },
-  "repository": "component/create.js"
+    "@electron-forge/cli": "^7.8.3",
+    "@electron-forge/maker-deb": "^7.8.3",
+    "@electron-forge/maker-rpm": "^7.8.3",
+    "@electron-forge/maker-squirrel": "^7.8.3",
+    "@electron-forge/maker-zip": "^7.8.3",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.8.3",
+    "@electron-forge/plugin-fuses": "^7.8.3",
+    "@electron/fuses": "^1.8.0",
+    "@types/react": "^18.2.0",
+    "@electron-forge/plugin-webpack": "^7.4.0",
+    "@types/react-dom": "^18.2.0",
+    "@vercel/webpack-asset-relocator-loader": "^1.7.3",
+    "css-loader": "^6.8.1",
+    "electron": "^29.1.5",
+    "node-loader": "^2.0.0",
+    "react": "^18.2.0",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "react-dom": "^18.2.0",
+    "style-loader": "^3.3.3",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.3.3"
+  }
 }

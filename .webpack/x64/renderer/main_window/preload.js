@@ -1,0 +1,2 @@
+(()=>{"use strict";const e=require("electron");e.contextBridge.exposeInMainWorld("electronAPI",{onBacktestResult:t=>e.ipcRenderer.on("backtest-result",(e,r)=>t(r))})})();
+//# sourceMappingURL=preload.js.map
